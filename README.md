@@ -1,4 +1,63 @@
+<div align="center">
+
 # Bee & Bear
+
+**A welcoming baby-care storefront, built toward a real commerce experience.**
+
+![Project status](https://img.shields.io/badge/status-Test%20storefront-d97706?style=flat-square)
+![Technology](https://img.shields.io/badge/built_with-Next.js%20%2B%20React%20%2B%20TypeScript-334155?style=flat-square)
+
+[Explore the code](https://github.com/prateekchaurasia11-lab/Bee-Bear) · [Future plans](#future-plans) · [About me](#about-me)
+
+</div>
+
+---
+
+## About the project
+
+Bee & Bear is a baby-care storefront with a responsive catalogue, product pages, shopping bag, wishlist, and Razorpay test-checkout routes. The current client showroom includes demonstration merchandise and concept artwork.
+
+**Current position:** a working storefront demo. Live sales still depend on confirmed commercial details, persistent order storage, authentication, and payment readiness.
+
+[Storefront deployment](https://bee-and-bear-prateek.netlify.app) · [Launch brief](LAUNCH_BRIEF.md) · [Deployment guide](DEPLOYMENT.md)
+
+The existing deployment record notes Netlify team-login protection; the link may require authorized access.
+
+## Shopping flow
+
+```mermaid
+flowchart LR
+    A[Browse catalogue] --> B[Choose a product and size]
+    B --> C[Shopping bag]
+    C --> D[Test checkout]
+    D --> E[Razorpay test verification]
+    E --> F[Demo order record]
+```
+
+## Future plans
+
+These priorities follow the [owner's launch brief](LAUNCH_BRIEF.md). They are pending work, not claims of live services.
+
+- [ ] Confirm final catalogue, pricing, stock, seller details, and delivery policies.
+- [ ] Replace process-memory orders with durable database-backed records.
+- [ ] Add authentication, saved addresses, and protected administration.
+- [ ] Configure the requested UPI-only live payment flow after merchant readiness.
+- [ ] Connect customer order updates and admin email notifications.
+- [ ] Add order tracking, reviews, coupons, and independently consented newsletter signup.
+
+## Long-term aim
+
+Build a dependable Indian baby-care shopping experience with clear product information, straightforward checkout, and reliable fulfilment. The next milestone is readiness for real orders backed by confirmed business details and durable operations.
+
+## About me
+
+I'm **Prateek Chaurasiya**, a B.Tech Information Technology student at **HBTU Kanpur** and a full-stack developer working with React, Next.js, REST APIs, Supabase, AWS, and practical AI workflows. I enjoy turning project ideas into useful web experiences and learning through implementation.
+
+[GitHub](https://github.com/prateekchaurasia11-lab) · [Portfolio source](https://github.com/prateekchaurasia11-lab/portfolio) · [LinkedIn](https://www.linkedin.com/in/prateek-chaurasiya-5b113b20b)
+
+---
+
+## Storefront guide
 
 An Indian baby-care storefront built with Next.js, React, and TypeScript. The original boutique homepage includes a lifestyle photo collage, editorial section, and animated product presentation.
 
